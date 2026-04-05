@@ -1,0 +1,1 @@
+const r=require('express').Router();const R=require('../models/Record');const a=require('../middleware/auth');r.post('/',a,async(req,res)=>res.json(await R.create({...req.body,userId:req.user.id})));r.get('/',a,async(req,res)=>res.json(await R.find()));module.exports=r;

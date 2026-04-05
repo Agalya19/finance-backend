@@ -1,0 +1,1 @@
+const r=require('express').Router();const U=require('../models/User');const a=require('../middleware/auth');const rl=require('../middleware/role');r.get('/',a,rl('admin'),async(req,res)=>res.json(await U.find()));module.exports=r;

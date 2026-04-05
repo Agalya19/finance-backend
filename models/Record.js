@@ -1,0 +1,1 @@
+const mongoose=require('mongoose');module.exports=mongoose.model('Record',new mongoose.Schema({amount:Number,type:String,category:String,date:Date,note:String,userId:String,isDeleted:Boolean}));
